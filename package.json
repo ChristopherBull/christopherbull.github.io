@@ -28,8 +28,8 @@
     }
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
     "@cspell/dict-medicalterms": "^4.1.9",
     "@cspell/dict-people-names": "^1.1.16",
     "@cspell/dict-scientific-terms-gb": "^1.0.7",
