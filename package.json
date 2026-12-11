@@ -37,6 +37,6 @@
     "@cspell/dict-software-terms": "^5.4.11",
     "cspell": "^10.7.0",
     "husky": "^9.1.7",
-    "markdownlint-cli2": "^0.24.0"
+    "markdownlint-cli2": "^0.24.2"
   }
 }
