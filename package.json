@@ -17,6 +17,16 @@
     "url": "https://github.com/ChristopherBull/christopherbull.github.io/issues"
   },
   "homepage": "https://github.com/ChristopherBull/christopherbull.github.io#readme",
+  "devEngines": {
+    "runtime": {
+      "name": "node",
+      "version": ">=26"
+    },
+    "packageManager": {
+      "name": "npm",
+      "version": ">=12"
+    }
+  },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",

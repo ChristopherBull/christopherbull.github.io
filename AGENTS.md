@@ -5,7 +5,7 @@ Personal website built with Jekyll (Minimal Mistakes remote theme), hosted on Gi
 ## Quick start
 
 ```bash
-mise install                    # install Node 24 + Ruby 3.3.9
+mise install                    # install Node 26, npm 12 + Ruby 3.3.9
 mise run install-deps           # npm ci + bundle install
 mise run serve                  # local server → http://localhost:4000/ (binds 0.0.0.0 for devcontainer)
 ```

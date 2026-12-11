@@ -18,6 +18,8 @@ jobs:
         with:
           node-version-file: .mise.toml
           cache: npm
+      - name: Use npm from devEngines
+        run: npm install -g "npm@$(node -p 'require("./package.json").devEngines.packageManager.version')"
       - name: Install dependencies
         run: npm ci
       - name: Check spelling
@@ -35,6 +37,8 @@ jobs:
         with:
           node-version-file: .mise.toml
           cache: npm
+      - name: Use npm from devEngines
+        run: npm install -g "npm@$(node -p 'require("./package.json").devEngines.packageManager.version')"
       - name: Install dependencies
         run: npm ci
       - name: Do linting

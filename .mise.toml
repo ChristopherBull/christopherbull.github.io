@@ -2,7 +2,8 @@
 ruby.compile = false
 
 [tools]
-node = { version = "24", postinstall = "npm ci" }
+node = { version = "26", postinstall = "npm ci" }
+npm = "12"
 ruby = { version = "3.3.9", postinstall = "bundle config set --local path 'vendor/bundle'; bundle install" }
 
 [tasks.serve]
