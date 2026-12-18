@@ -1,6 +1,10 @@
 <!-- begin _includes/head/custom.html -->
 {% comment %} Identity {% endcomment %}
 <link rel="me" href="https://fediscience.org/@ChrisBull">
+{% if page.url == "/" %}
+  <meta name="ocs-site-verification" content="2f9a7212a381fa190004641fbd5e4aae" />
+{% endif %}
+
 {% comment %} Preconnect for theme's external JS {% endcomment %}
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 {% comment %} Critical CSS: reserve space for theme images that have no width/height, to avoid layout shift (CLS). E.g. the masthead logo is 0x0 until decoded; when it arrives it squeezes the title, which re-wraps and shifts the whole page. Keep these here rather than in the non-critical (late-swapped) stylesheet. {% endcomment %}
